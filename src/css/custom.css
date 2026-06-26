@@ -1,0 +1,108 @@
+:root {
+  /* FIFA 2026 palette — deep navy + gold */
+  --fifa-navy: #0a1628;
+  --fifa-navy-mid: #1a2e4a;
+  --fifa-navy-light: #253f63;
+  --fifa-gold: #c9a227;
+  --fifa-gold-light: #e8c355;
+  --fifa-gold-lighter: #fdf3d0;
+  --fifa-red: #c0392b;
+  --fifa-green: #27ae60;
+  --fifa-grey-dark: #424242;
+  --fifa-grey: #757575;
+  --fifa-grey-light: #e0e0e0;
+  --fifa-grey-mid: #c2c2c2;
+  --fifa-grey-lighter: #f5f5f5;
+  --fifa-white: #ffffff;
+
+  --ifm-color-primary: var(--fifa-gold);
+  --ifm-color-primary-dark: #b5901f;
+  --ifm-color-primary-darker: #a8861c;
+  --ifm-color-primary-darkest: #8b6e17;
+  --ifm-color-primary-light: #d1ab3a;
+  --ifm-color-primary-lighter: #d4b048;
+  --ifm-color-primary-lightest: #dcbe66;
+
+  --ifm-navbar-background-color: var(--fifa-navy);
+  --ifm-navbar-link-color: #e0e0e0;
+  --ifm-navbar-link-hover-color: var(--fifa-gold-light);
+  --ifm-navbar-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+/* ── Navbar ── */
+.navbar {
+  background: var(--fifa-navy) !important;
+}
+
+.navbar__logo img {
+  height: 28px;
+  width: 28px;
+}
+
+.navbar__title {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--fifa-white);
+}
+
+/* ── Generic card ── */
+.wc-card {
+  background: var(--fifa-white);
+  border: 1px solid var(--fifa-grey-light);
+  border-left: 5px solid var(--fifa-gold);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow 0.15s ease;
+}
+
+.wc-card:hover {
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* ── Grid ── */
+.wc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* ── Badge ── */
+.wc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--fifa-grey-lighter);
+  border: 1px solid var(--fifa-grey-light);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--fifa-grey-dark);
+  white-space: nowrap;
+}
+
+.wc-badge--gold {
+  background: var(--fifa-gold-lighter);
+  border-color: var(--fifa-gold);
+  color: #7a5e0a;
+}
+
+/* ── Section header ── */
+.wc-section-title {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fifa-grey);
+  margin: 0 0 0.75rem;
+}
+
+/* ── Status bar clearance ── */
+.main-wrapper {
+  padding-bottom: 40px;
+}
